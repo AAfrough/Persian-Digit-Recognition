@@ -1,0 +1,39 @@
+# Build outputs
+Debug/
+Release/
+build/
+Build/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+*.a
+
+# IDE temporary files
+.metadata/
+.settings/
+*.launch
+
+# Backup and temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python temporary files (if any)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
